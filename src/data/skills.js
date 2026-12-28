@@ -14,7 +14,7 @@ export const skillCategories = [
         accent: 'coral',
         summary: 'PL로 합류하든 정규직으로 합류하든, 시스템 전체 설계와 분석을 끌고 가는 게 본업입니다.',
         skills: [
-            { name: 'PL (Project Leader)',  years: 1,  level: 5, current: true, context: '한국청소년복지개발원 (부산, 1년+ 진행 중)' },
+            { name: 'PL (Project Leader)',  years: 1,  level: 5, current: true, context: '한국청소년상담복지개발원 (부산, 1년+ 진행 중)' },
             { name: 'Architecture Design',  years: 17, level: 5,                context: '17년간 SI/공공/대기업 시스템 설계 주도' },
             { name: 'System Analysis',      years: 17, level: 5,                context: '요구사항 → 도메인 모델링 → 명세서까지' },
             { name: 'DB Modeling',          years: 17, level: 5,                context: 'Oracle / PostgreSQL / S/4 HANA 풀사이클' },
@@ -80,7 +80,7 @@ export const skillCategories = [
         summary: '직접 코딩보다는 PL 관점에서 도입·운영·통합을 끌고 가는 솔루션들. 제이쿼리·EMRO 같은 핸즈온 경험이 그 토대.',
         skills: [
             { name: 'EMRO',                 years: 1,  level: 4, context: '현대위아 GQIS SCM 통합 — 핸즈온 경험' },
-            { name: 'eXBuild (PL 관점)',    years: 1,  level: 3, current: true, context: '한국청소년복지개발원 — 도입·운영 리딩' },
+            { name: 'eXBuild (PL 관점)',    years: 1,  level: 3, current: true, context: '한국청소년상담복지개발원 — 도입·운영 리딩' },
             { name: 'Wisenut Search',       years: 1,  level: 3, current: true, context: '검색엔진 도입·통합 — PL 시점' },
             { name: '시스템 통합 (EAI)',     years: 12, level: 5, context: '레거시 ↔ 신규 연동 다수 — 직접 구현' },
         ],
@@ -96,7 +96,7 @@ export const skillCategories = [
         skills: [
             { name: '발전·에너지',            years: 4,  level: 5, context: '원자력(두산에너빌리티) / 풍력 / 부산시청 모니터링' },
             { name: '조선·중공업',            years: 5,  level: 5, context: 'STX 엔진·파이프 / 한화오션 / 성동조선해양' },
-            { name: '공공·복지 SI',          years: 5,  level: 5, context: '한국청소년복지개발원 / 한국전기연구원 / 지질연' },
+            { name: '공공·복지 SI',          years: 5,  level: 5, context: '한국청소년상담복지개발원 / 한국전기연구원 / 지질연' },
             { name: 'ERP / MES / LIMS',     years: 8,  level: 5, context: '삼송 / 일주GNS / 에스티 / LIMS 3년' },
             { name: '자동차 부품',            years: 1,  level: 4, context: '현대위아 GQIS' },
         ],
