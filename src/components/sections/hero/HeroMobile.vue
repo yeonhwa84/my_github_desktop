@@ -31,7 +31,7 @@ const onCta = (id) => (e) => {
             </h1>
 
             <p class="bio">
-                <strong>"이거 될까?"</strong> 싶었던 문제를 풀어낸 짜릿함이 17년을 끌고 왔습니다. 발전·중공업·공공 SI 두 흐름을 모두 다뤄온 <em>풀스택 개발자</em>입니다.
+                <strong>"이거 될까?"</strong> 싶었던 문제를 풀어낸 짜릿함이 15년을 끌고 왔습니다. 발전·중공업·공공 SI 두 흐름을 모두 다뤄온 <em>풀스택 개발자</em>입니다.
             </p>
 
             <div class="cta-row">
@@ -62,7 +62,7 @@ const onCta = (id) => (e) => {
                 </article>
 
                 <article class="bento-stat is-aqua">
-                    <span class="bs-num">17<sup>+</sup></span>
+                    <span class="bs-num">15<sup>+</sup></span>
                     <span class="bs-lbl">years</span>
                 </article>
                 <article class="bento-stat is-sun">
