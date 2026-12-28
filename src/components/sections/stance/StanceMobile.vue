@@ -21,7 +21,7 @@ const cardColors = ['is-aqua', 'is-sun', 'is-lime', 'is-coral'];
 
         <aside class="lead">
             <p v-html="stance.lead" />
-            <span class="lead-sig">— Yeonhwa Lee · 17y of context</span>
+            <span class="lead-sig">— Yeonhwa Lee · 15y of context</span>
         </aside>
 
         <div class="cards">
@@ -45,7 +45,7 @@ const cardColors = ['is-aqua', 'is-sun', 'is-lime', 'is-coral'];
                     <span class="dot" /> studying
                 </span>
             </header>
-            <p class="l-sub">17년차여도 매일 새 것이 나옵니다. 가장 먼저 들여다보고, 안전하게 도구함에 넣는 게 시니어의 일.</p>
+            <p class="l-sub">15년을 일해도 매일 새 것이 나옵니다. 가장 먼저 들여다보고, 안전하게 도구함에 넣는 게 시니어의 일.</p>
 
             <ul class="l-list">
                 <li v-for="item in stance.learning" :key="item.tag">
