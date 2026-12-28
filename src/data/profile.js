@@ -13,7 +13,7 @@ export const profile = {
     // 현재 진행 중인 프로젝트 (Hero & About에 노출)
     nowLeading: {
         kicker: 'Currently Leading',
-        company: '한국청소년복지개발원',
+        company: '한국청소년상담복지개발원',
         location: '부산 · Busan',
         role: 'Project Leader (PL)',
         period: '2025 — Now · 1 year+',
@@ -29,7 +29,7 @@ export const profile = {
         bio: [
             '<strong>"이거 될까?"</strong> 싶었던 문제를 풀어낸 그 짜릿함이, 17년을 끌고 왔습니다.',
             '발전·중공업·공공 SI 현장에서 <strong>그린필드 신규 구축</strong>과 <strong>레거시 전환</strong>, 두 흐름을 모두 다뤄온 풀스택 개발자입니다.',
-            '현재는 <strong>한국청소년복지개발원</strong>(부산)에서 <strong>PL</strong>로 1년 넘게, 시스템 전체 <strong>설계·분석</strong>을 주도하고 있습니다.',
+            '현재는 <strong>한국청소년상담복지개발원</strong>(부산)에서 <strong>PL</strong>로 1년 넘게, 시스템 전체 <strong>설계·분석</strong>을 주도하고 있습니다.',
         ],
         keywords: ['Java', 'Spring Boot', 'Oracle', 'PostgreSQL', '전자정부프레임워크', 'eXBuild', 'Wisenut'],
     },
@@ -121,7 +121,7 @@ export const profile = {
             { name: '발전·에너지',     detail: '두산에너빌리티 원자력 / 두산 풍력 / 부산시청 에너지' },
             { name: '조선·중공업',     detail: '한화오션 / STX 엔진·파이프 / 성동조선해양' },
             { name: '자동차 부품',     detail: '현대위아 GQIS' },
-            { name: '공공·복지',       detail: '한국청소년복지개발원 PL / 한국전기연구원 LIMS / 지질연' },
+            { name: '공공·복지',       detail: '한국청소년상담복지개발원 PL / 한국전기연구원 LIMS / 지질연' },
             { name: 'ERP·HR·MES',     detail: '삼송 / 에스티 / 일주GNS' },
         ],
     },
