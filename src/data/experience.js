@@ -57,7 +57,7 @@ export const experienceArchive = [
         company: '두루소프트',
         role: '차장',
         project: 'STX 엔진 ESP',
-        description: '엔진 제어 시스템 개발 참여.',
+        description: '품질 관리 시스템 개발 참여.',
         tags: ['App Dev'],
     },
     {
