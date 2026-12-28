@@ -33,7 +33,7 @@ export const skillCategories = [
         skills: [
             { name: 'Java',                 years: 17, level: 5, context: 'JDK 6 → 17, 17년 메인 백엔드' },
             { name: 'Spring / Spring Boot', years: 14, level: 5, context: 'MVC, JPA, MyBatis, RESTful API' },
-            { name: '전자정부프레임워크',      years: 10, level: 5, context: '공공 SI · 한국전기연구원 LIMS · GQIS' },
+            { name: '전자정부프레임워크',      years: 10, level: 5, context: '공공 SI · 한국전기연구원 LIMS · STX엔진' },
             { name: 'JSP / Servlet',        years: 15, level: 4, context: '레거시 운영 + 신규 개발' },
             { name: 'PowerBuilder',         years: 4,  level: 4, context: '성동조선해양 자재/회계 (4년)' },
         ],
@@ -50,7 +50,7 @@ export const skillCategories = [
             { name: 'Oracle',                years: 17, level: 5, context: '17년 메인 RDB, 모델링·튜닝·운영' },
             { name: 'Query Optimization',    years: 17, level: 5, context: '대용량 쿼리·인덱스·실행계획 분석' },
             { name: 'Data Migration',        years: 10, level: 5, context: 'GQIS / S/4 HANA / LIMS 다수' },
-            { name: 'PostgreSQL',            years: 5,  level: 4, context: '두산 풍력 / 가온소프트 신규 시스템' },
+            { name: 'PostgreSQL',            years: 5,  level: 4, context: '가온소프트 웹앱 / 개인 프로젝트 gov-doc-ai' },
             { name: 'SAP S/4 HANA',          years: 1,  level: 3, context: '한화오션 전환 프로젝트' },
         ],
     },
@@ -79,7 +79,7 @@ export const skillCategories = [
         accent: 'rose',
         summary: '직접 코딩보다는 PL 관점에서 도입·운영·통합을 끌고 가는 솔루션들. 제이쿼리·EMRO 같은 핸즈온 경험이 그 토대.',
         skills: [
-            { name: 'EMRO',                 years: 1,  level: 4, context: '현대위아 GQIS SCM 통합 — 핸즈온 경험' },
+            { name: 'EMRO',                 years: 1,  level: 4, context: '현대위아 GQIS 웹 전환 / 두산에너빌리티 HR 채용 — 핸즈온 경험' },
             { name: 'eXBuild (PL 관점)',    years: 1,  level: 3, current: true, context: '한국청소년상담복지개발원 — 도입·운영 리딩' },
             { name: 'Wisenut Search',       years: 1,  level: 3, current: true, context: '검색엔진 도입·통합 — PL 시점' },
             { name: '시스템 통합 (EAI)',     years: 12, level: 5, context: '레거시 ↔ 신규 연동 다수 — 직접 구현' },
