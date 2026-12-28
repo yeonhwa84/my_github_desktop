@@ -5,7 +5,7 @@ export const profile = {
     role: 'Senior Full-Stack Developer · PL',
     yearsOfExperience: 17,
     email: 'yeanhwa84@gmail.com',
-    github: 'github.com/yeonhwa',
+    github: 'github.com/yeonhwa84',
     linkedin: 'linkedin.com/in/yeonhwa',
     available: true,
     year: 2026,
