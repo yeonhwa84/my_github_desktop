@@ -2,7 +2,7 @@
 export const experienceRecent = [
     {
         period: '2025 — 현재 (1년+)',
-        company: '한국청소년복지개발원 · 부산',
+        company: '한국청소년상담복지개발원 · 부산',
         role: 'PL (Project Leader) · 프리랜서',
         project: '시스템 전체 설계·분석 및 PL 리딩',
         description: '솔루션 도입(eXBuild, Wisenut 검색엔진)을 포함한 시스템 전반의 아키텍처·분석·운영을 주도. 기획서부터 운영 안정화까지 풀사이클을 책임지는 PL 역할 수행 중.',
