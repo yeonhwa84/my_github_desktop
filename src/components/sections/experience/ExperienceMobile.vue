@@ -14,7 +14,7 @@ const toggle = () => { expanded.value = !expanded.value; };
                 Work <span class="title-pop">History</span>
             </h2>
             <p class="lead">
-                2003년 학교 행정실 → 자재정보팀 4년 → 차장 → 수석연구원. 한 단계씩 쌓아온 17년의 궤적.
+                2003년 학교 행정실 → 자재정보팀 4년 → 차장 → 수석연구원. 한 단계씩 쌓아온 IT 경력 15년의 궤적.
             </p>
         </header>
 
