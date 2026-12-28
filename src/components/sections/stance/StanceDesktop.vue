@@ -22,7 +22,7 @@ const stance = profile.stance;
 
                 <aside class="stance-lead">
                     <p v-html="stance.lead" />
-                    <span class="lead-sig mono">— Yeonhwa Lee · 17y of context</span>
+                    <span class="lead-sig mono">— Yeonhwa Lee · 15y of context</span>
                 </aside>
             </div>
 
@@ -51,7 +51,7 @@ const stance = profile.stance;
                             Always in <span class="display-italic accent">beta.</span>
                         </h3>
                         <p class="learn-sub">
-                            17년차여도 매일 새 것이 나옵니다. 가장 먼저 들여다보고, 안전하게 도구함에 넣는 게 시니어의 일.
+                            15년을 일해도 매일 새 것이 나옵니다. 가장 먼저 들여다보고, 안전하게 도구함에 넣는 게 시니어의 일.
                         </p>
                     </div>
                     <span class="learn-status mono">
