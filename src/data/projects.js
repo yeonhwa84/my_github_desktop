@@ -10,11 +10,11 @@ export const projects = [
     },
     {
         num: '02',
-        title: '두산 풍력 데이터 관리 시스템',
+        title: '두산 풍력 시스템 구축',
         sector: 'Renewable Energy',
         period: '2023 — 2024',
-        description: '친환경 에너지 도메인 신규 시스템을 그린필드로 구축. DB 설계부터 비즈니스 로직, 프론트엔드 연동까지 풀스택으로 담당.',
-        stack: ['Java', 'Spring Boot', 'PostgreSQL', 'JavaScript'],
+        description: '두산에너빌리티의 풍력 시스템을 새로 구축하는 프로젝트에서 개발을 담당.',
+        stack: ['Java', 'Oracle', 'MSSQL', 'MariaDB', 'TUI Grid'],
         accent: 'sage',
     },
     {
@@ -22,8 +22,8 @@ export const projects = [
         title: '현대위아 GQIS 웹 전환',
         sector: 'Manufacturing',
         period: '2023',
-        description: '레거시 시스템을 웹 기반으로 전환. 데이터 마이그레이션·신규 화면·API 개발을 통해 운영 안정성과 확장성을 동시에 확보.',
-        stack: ['Java', '전자정부', 'Oracle', 'EMRO'],
+        description: '기존 시스템을 웹 기반으로 전환하면서 엠로 프레임워크로 컨버전.',
+        stack: ['Java', 'Tibero', 'EMRO'],
         accent: 'butter',
     },
     {
@@ -31,8 +31,8 @@ export const projects = [
         title: '한화오션 S/4 HANA 전환',
         sector: 'Enterprise',
         period: '2022 — 2023',
-        description: '대규모 ERP 마이그레이션. 데이터 정합성 검증과 업무 프로세스 재설계, 시스템 통합을 단계적으로 수행.',
-        stack: ['SAP S/4 HANA', 'Data Migration'],
+        description: '사내 시스템을 SAP S/4 HANA 환경으로 전환하는 프로젝트에서 프로그램 개발과 테스트를 담당.',
+        stack: ['Java', 'XPlatform', 'Nexacro', 'SAP HANA'],
         accent: 'rose',
     },
     {
