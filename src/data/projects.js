@@ -3,7 +3,7 @@ export const projects = [
         num: '01',
         title: '두산에너빌리티 원자력서비스 포털',
         sector: 'Energy · Nuclear',
-        period: '2024 — Now',
+        period: '2024',
         description: '대용량 데이터 처리 최적화와 트랜잭션 안정화를 통해 신규 기능을 무중단 오픈. 사용자 워크플로우 재설계로 사용성 개선.',
         stack: ['Java', 'Spring', 'Oracle', '웹스퀘어'],
         accent: 'coral',
@@ -76,8 +76,6 @@ export const projects = [
         description: '전자정부 표준프레임워크 5.0 실행환경을 직접 구성해 구동한 실습 프로젝트.',
         stack: ['eGovFrame 5.0', 'Spring', 'Java'],
         accent: 'butter',
-        link: 'https://github.com/yeonhwa84/app',
-        linkLabel: 'GitHub',
     },
     {
         num: '09',
@@ -87,7 +85,5 @@ export const projects = [
         description: 'Vue로 만든 비주얼노벨(스토리 분기) 토이 프로젝트.',
         stack: ['Vue', 'JavaScript'],
         accent: 'coral',
-        link: 'https://github.com/yeonhwa84/visual-novel',
-        linkLabel: 'GitHub',
     },
 ];
