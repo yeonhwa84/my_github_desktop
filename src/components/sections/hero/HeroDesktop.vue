@@ -38,10 +38,10 @@ const onCta = (id) => (e) => {
                 </h1>
 
                 <p class="hero-bio">
-                    <strong>"이거 될까?"</strong> 싶었던 문제를 풀어낸 짜릿함이 17년을 끌고 왔습니다.
+                    <strong>"이거 될까?"</strong> 싶었던 문제를 풀어낸 짜릿함이 15년을 끌고 왔습니다.
                     발전·중공업·공공 SI 현장에서 <strong>그린필드 신규 구축</strong>과 <strong>레거시 전환</strong>,
                     두 흐름을 모두 다뤄온 풀스택 개발자입니다. 어떤 형태로 합류해도,
-                    <em>맡은 일은 끝까지</em>—그게 17년의 룰입니다.
+                    <em>맡은 일은 끝까지</em>—그게 15년의 룰입니다.
                 </p>
 
                 <div class="hero-actions">
@@ -87,7 +87,7 @@ const onCta = (id) => (e) => {
 
                 <div class="hero-stats">
                     <div class="stat-block">
-                        <span class="stat-num display">17<sup>+</sup></span>
+                        <span class="stat-num display">15<sup>+</sup></span>
                         <span class="stat-lbl mono">years</span>
                     </div>
                     <div class="stat-block">
