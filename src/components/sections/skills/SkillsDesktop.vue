@@ -14,7 +14,7 @@ import MarqueeStrip from '@/components/ui/MarqueeStrip.vue';
                     to the <span class="accent">table.</span>
                 </template>
                 <template #lead>
-                    17년치 도구함. 깊이는 연차로, 폭은 도메인으로 — 모든 항목은 실제 프로젝트에서 검증된 것만 적었습니다.
+                    15년치 도구함. 깊이는 연차로, 폭은 도메인으로 — 모든 항목은 실제 프로젝트에서 검증된 것만 적었습니다.
                 </template>
             </SectionHead>
 
