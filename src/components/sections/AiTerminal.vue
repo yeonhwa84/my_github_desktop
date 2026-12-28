@@ -35,7 +35,7 @@ const EXPR = {
 const ANSWERS = {
     greet: () => [
         { k: 'h', v: '안녕하세요! 저는 모찌예요 ✦ 이연화(Yeonhwa Lee)님의 AI 포트폴리오 어시스턴트입니다.' },
-        { k: 'p', v: '17년차 풀스택 개발자 · 현재 PL. 궁금한 걸 아래에서 고르거나 직접 입력해 보세요.' },
+        { k: 'p', v: 'IT 경력 15년 풀스택 개발자 · 현재 PL. 궁금한 걸 아래에서 고르거나 직접 입력해 보세요.' },
         { k: 'note', v: '사용 가능: now · about · skills · projects · experience · stance · contact' },
     ],
     now: () => [
